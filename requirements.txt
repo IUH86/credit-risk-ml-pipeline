@@ -2,5 +2,6 @@ pandas
 numpy
 scikit-learn
 matplotlib
+joblib
 pytest
 jupyter
